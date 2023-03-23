@@ -1,0 +1,85 @@
+Team Management - Forming Team Information
+
+Team Members:
+Erik Guaman
+Email: [ejg8@njit.edu](mailto:ejg8@njit.edu)
+Contact Preference: email
+Jason Bilawsky
+Email: [jgb36@njit.edu](mailto:jgb36@njit.edu)
+Contact Preference: Phone (732-277-7161)
+
+Project Responsibilities:
+Project Management and Team Formation Report: 
+Assigned Members: Erik Guaman
+Timeline: 2 days 
+Potential Roadblocks: Lack of consensus on the scope of the project, difficulty in identifying the right skill sets required, availability of team members.
+
+Web Accessibility and Internationalization Research, Implementation, Testing, and Issue Resolutions: 
+Assigned Members: Jason Bilawsky
+Timeline: 5 days 
+Potential Roadblocks: Technical challenges in developing a fully accessible and internationalized website, difficulty in finding specialized resources.
+
+SEO Research, Implementation, Testing, and Issue Resolutions:
+Assigned Members: Jason Bilawsky
+Timeline: 5 days 
+Potential Roadblocks: Fluctuations in search engine algorithms, intense competition for keywords, and limited resources.
+
+DevOps and SRE Research, Implementation, Testing, and Issue Resolutions:
+Assigned Members: Erik Guaman 
+Timeline: 4 days
+Potential Roadblocks: Complex infrastructure requirements, lack of automation, and limited expertise.
+
+Testing and Quality Assurance: 
+Assigned Members: Erik Guaman
+Timeline: ongoing 
+Potential Roadblocks: Technical issues with testing tools, lack of documentation or testing scenarios, and difficulty in reproducing bugs.
+
+Development of Responsive Content Template and Homepage: 
+Assigned Members: Erik Guaman
+Timeline: 2 days
+Potential Roadblocks: Technical challenges in designing a responsive template, difficulty in aligning design with business requirements.
+
+Website Legal Research, Implementation, Testing, and Issue Resolutions: 
+Assigned Members: Jason Bilawsky
+Timeline: 1 week
+Potential Roadblocks: Complexity of legal regulations, lack of expertise in interpreting legal requirements, and difficulty in integrating legal requirements with technical implementations.
+
+Team Improvement Plan: 
+Assigned Members: Jason Bilawsky
+Timeline: ongoing 
+Potential Roadblocks: Difficulty in identifying areas for improvement, lack of resources for implementing improvement programs, and resistance to change. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Retrospective Report:
+This report is written for the task of forming a cross-functional team and assigning responsibilities to members of the project after speaking to each other about our strengths and weaknesses.
+
+What we learned:
+During the first sprint, we learned that it is essential to establish clear goals and expectations at the beginning of the project. We also realized the importance of effective communication and collaboration to ensure that everyone is on the same page. Additionally, we learned that continuous feedback and evaluation are essential for identifying areas for improvement and adapting to changing circumstances.
+
+What went well:
+During the first sprint, the team was able to establish a good level of communication, which helped us to stay on track and meet our goals. We held regular team meetings and assigned clear roles and responsibilities for each member. We also utilized collaboration tools such as Slack and Discord to stay connected and track our progress. 
+
+What can be improved: 
+While communication was good, we identified some areas that need improvement. One issue was that we had some confusion on what each responsibility was required and clarifying the objectives. To address this, we will implement a scheduled meet up to resolve any confusion. 
+
+Improvements for the next sprint:
+Some of the improvements that my team plan to implement for the next sprint are: holding regular meetings according to everyone’s availability, encouraging more open communication so we are able to hear each other’s thoughts on the project, developing processes for project management like creating a centralized repository to result in just one finalized project. 
+
+In conclusion, forming cross-functional teams and documenting our responsibilities was a valuable learning experience for our team. While there were some areas for improvement, we were able to complete this assignment. Moving forward, we will implement the improvements discussed in this report to enhance our communication, documentation, and overall project management. We are confident that these changes will help us to achieve greater success in future sprints.
